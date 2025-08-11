@@ -35,7 +35,7 @@ Every dish is made fresh daily, using quality ingredients and traditional techni
 ## Visit Us
 
 - Best visiting hours: Weekdays 2pm–5pm for a quieter, relaxed dining experience
-- Address: Dimosthenous 48, 17672 Kallithea, Attica, Greece
+- Address: [Dimosthenous 48, 17672 Kallithea, Attica, Greece](https://www.google.com/maps/place/Dimosthenous+48,+Kallithea+176+71/@37.9565702,23.7106529,888m/data=!3m1!1e3!4m6!3m5!1s0x14a1bc55ee53ece7:0xf88c808dd92b6d74!8m2!3d37.9566025!4d23.7106779!16s%2Fg%2F11pw2vry8d?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D)
 - Contact: Tel: +30 210 9577 846, Mobile: +30 697 1701 113, Email: info@matzourana.gr
 
 **Holiday Notice (12/8 - 18/8/2025):**  
@@ -46,8 +46,8 @@ Every dish is made fresh daily, using quality ingredients and traditional techni
 ## Connect With Us
 
 Follow our updates and share your experience on review sites like:
-- [TripAdvisor](https://www.tripadvisor.com)
-- [Google Maps](https://maps.google.com)
+- [TripAdvisor](https://www.tripadvisor.com/Restaurant_Review-g262046-d33012087-Reviews-Matzourana-Kallithea_Attica.html)
+- [Google Maps](https://www.google.com/maps/place/Dimosthenous+48,+Kallithea+176+71/@37.9565702,23.7106529,888m/data=!3m1!1e3!4m6!3m5!1s0x14a1bc55ee53ece7:0xf88c808dd92b6d74!8m2!3d37.9566025!4d23.7106779!16s%2Fg%2F11pw2vry8d?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D)
 - [Restaurant Guru](https://restaurantguru.com)
 
 ---
@@ -69,7 +69,7 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
 
 2. **Food & Travel Blogs**
    - Collaborate with bloggers for guest posts or features about Greek cuisine, highlighting specialties like **κόκορας κρασάτος** and **λαχανοντολμάδες**.
-   - Include backlinks to [https://www.matzourana.gr](https://www.matzourana.gr) naturally (e.g., "Visit Matzourana Grill for authentic flavors").
+   - Include backlinks to [https://matzourana.gr](https://matzourana.gr) naturally (e.g., "Visit Matzourana Grill for authentic flavors").
    - **Timeline**: Target 2–3 posts by September 2025.
 
 3. **Social Media**
@@ -107,9 +107,10 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
 ## Contact & Collaborations
 
 For guest posts, partnerships, or reviews, contact us at:  
-**Email:** info@matzourana.gr  
+**Email:** matzourana_eatery@gmail.com  
 **Phone:** +30 210 9577 846  
 
 ---
 
 *Experience the heart of Greek flavors at Matzourana Grill — where tradition meets taste.* [Visit our website for the full menu and online orders](https://matzourana.gr)
+
