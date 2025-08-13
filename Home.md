@@ -112,5 +112,5 @@ For guest posts, partnerships, or reviews, contact us at:
 
 ---
 
-*Experience the heart of Greek flavors at Matzourana Grill — where tradition meets taste.* [Visit our website for the full menu and online orders](https://matzourana.gr)
+*Experience the heart of Greek flavors at Matzourana Grill — where tradition meets taste.* [Visit our website for the full menu and online orders](https://www.matzourana.gr)
 
