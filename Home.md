@@ -19,7 +19,7 @@ At **Matzourana Grill**, we specialize in **μαγειρευτά** dishes prepar
 - **Λαχανοντολμάδες** — stuffed cabbage leaves with fragrant herbs
 - **Κολοκυθάκια γεμιστά** — zucchini stuffed with rice and fresh vegetables
 
-Every dish is made fresh daily, using quality ingredients and traditional techniques. [Explore our full menu](https://matzourana.gr/menu).
+Every dish is made fresh daily, using quality ingredients and traditional techniques. [Explore our full menu](https://www.matzourana.gr).
 
 ---
 
@@ -36,7 +36,7 @@ Every dish is made fresh daily, using quality ingredients and traditional techni
 
 - Best visiting hours: Weekdays 2pm–5pm for a quieter, relaxed dining experience
 - Address: [Dimosthenous 48, 17672 Kallithea, Attica, Greece](https://www.google.com/maps/place/Dimosthenous+48,+Kallithea+176+71/@37.9565702,23.7106529,888m/data=!3m1!1e3!4m6!3m5!1s0x14a1bc55ee53ece7:0xf88c808dd92b6d74!8m2!3d37.9566025!4d23.7106779!16s%2Fg%2F11pw2vry8d?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D)
-- Contact: Tel: +30 210 9577 846, Mobile: +30 697 1701 113, Email: info@matzourana.gr
+- Contact: Tel: +30 210 9577 846, Email: matzourana.eatery@gmail.com
 
 **Holiday Notice (12/8 - 18/8/2025):**  
 *The restaurant will be closed from 12/8 to 18/8. Enjoy a nice holiday period! 🌞🏖️ We look forward to serving you soon!*
