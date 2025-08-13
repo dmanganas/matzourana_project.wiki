@@ -64,7 +64,7 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
 
 1. **Local Review Platforms & Directories**
    - Create/update profiles on TripAdvisor, Google My Business, Restaurant Guru, and Greek restaurant directories (e.g., xo.gr).
-   - Add the website link [https://matzourana.gr](https://matzourana.gr) with anchor text like "Matzourana Grill menu" or "Greek cuisine in Kallithea."
+   - Add the website link [https://www.matzourana.gr](https://matzourana.gr) with anchor text like "Matzourana Grill menu" or "Greek cuisine in Kallithea."
    - **Timeline**: Complete by end of August 2025.
 
 2. **Food & Travel Blogs**
