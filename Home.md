@@ -78,15 +78,15 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
    - **Timeline**: Update bios by August 15, 2025.
 
 4. **Local Partnerships**
-   - Partner with nearby businesses (e.g., local wineries) or events and get listed with backlinks to [matzourana.gr](https://matzourana.gr).
+   - Partner with nearby businesses (e.g., local wineries) or events and get listed with backlinks to [matzourana.gr](https://www.matzourana.gr).
    - **Timeline**: Secure 1–2 partnerships by October 2025.
 
 5. **Q&A and Forums**
-   - Engage on Greek food forums or Reddit Greece, offering tips (e.g., "Try λαχανοντολμάδες with our recipe") and linking to [https://matzourana.gr](https://www.matzourana.gr).
+   - Engage on Greek food forums or Reddit Greece, offering tips (e.g., "Try λαχανοντολμάδες with our recipe") and linking to [https://www.matzourana.gr](https://www.matzourana.gr).
    - **Timeline**: Start by August 20, 2025.
 
 6. **GitHub Wiki & Personal Blogs**
-   - Use this wiki and personal blogs to create articles (e.g., "Best Greek Dishes in Kallithea") linking to [matzourana.gr](https://matzourana.gr).
+   - Use this wiki and personal blogs to create articles (e.g., "Best Greek Dishes in Kallithea") linking to [matzourana.gr](https://www.matzourana.gr).
    - **Timeline**: Update wiki by August 15, 2025.
 
 ---
