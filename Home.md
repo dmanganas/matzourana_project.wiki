@@ -69,7 +69,7 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
 
 2. **Food & Travel Blogs**
    - Collaborate with bloggers for guest posts or features about Greek cuisine, highlighting specialties like **κόκορας κρασάτος** and **λαχανοντολμάδες**.
-   - Include backlinks to [https://matzourana.gr](https://matzourana.gr) naturally (e.g., "Visit Matzourana Grill for authentic flavors").
+   - Include backlinks to [https://www.matzourana.gr](https://matzourana.gr) naturally (e.g., "Visit Matzourana Grill for authentic flavors").
    - **Timeline**: Target 2–3 posts by September 2025.
 
 3. **Social Media**
@@ -82,7 +82,7 @@ Backlinks from reputable sites increase our website’s authority, improving Goo
    - **Timeline**: Secure 1–2 partnerships by October 2025.
 
 5. **Q&A and Forums**
-   - Engage on Greek food forums or Reddit Greece, offering tips (e.g., "Try λαχανοντολμάδες with our recipe") and linking to [https://matzourana.gr](https://matzourana.gr).
+   - Engage on Greek food forums or Reddit Greece, offering tips (e.g., "Try λαχανοντολμάδες with our recipe") and linking to [https://matzourana.gr](https://www.matzourana.gr).
    - **Timeline**: Start by August 20, 2025.
 
 6. **GitHub Wiki & Personal Blogs**
