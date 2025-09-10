@@ -1,4 +1,4 @@
-# Matzourana Grill - Authentic Greek Cuisine in Kallithea
+# Matzourana Eatery - Authentic Greek Cuisine in Kallithea
 
 Welcome to **Matzourana Grill**, your destination for **traditional Greek home-cooked meals** in the heart of **Kallithea**. 🌴
 
@@ -6,7 +6,7 @@ Welcome to **Matzourana Grill**, your destination for **traditional Greek home-c
 
 ## About Us
 
-At **Matzourana Grill**, we specialize in **μαγειρευτά** dishes prepared with love and respect for Greek culinary traditions. Our goal is to bring you the true flavors of Greece, with recipes passed down through generations.
+At **Matzourana Eatery**, we specialize in **μαγειρευτά** dishes prepared with love and respect for Greek culinary traditions. Our goal is to bring you the true flavors of Greece, with recipes passed down through generations.
 
 ---
 
@@ -43,12 +43,29 @@ Every dish is made fresh daily, using quality ingredients and traditional techni
 
 ---
 
-## Connect With Us
+## Follow Matzourana Eatery
 
-Follow our updates and share your experience on review sites like:
-- [TripAdvisor](https://www.tripadvisor.com/Restaurant_Review-g262046-d33012087-Reviews-Matzourana-Kallithea_Attica.html)
-- [Google Maps](https://www.google.com/maps/place/Dimosthenous+48,+Kallithea+176+71/@37.9565702,23.7106529,888m/data=!3m1!1e3!4m6!3m5!1s0x14a1bc55ee53ece7:0xf88c808dd92b6d74!8m2!3d37.9566025!4d23.7106779!16s%2Fg%2F11pw2vry8d?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D)
-- [Restaurant Guru](https://restaurantguru.com)
+Follow our updates and share your experience on review sites:
+
+- [TripAdvisor](https://www.tripadvisor.com/Restaurant_Review-g262046-d33012087-Reviews-Matzourana-Kallithea_Attica.html)  
+- [Google Maps](https://www.google.com/maps/place/Dimosthenous+48,+Kallithea+176+71/@37.9565702,23.7106529,888m/data=!3m1!1e3!4m6!3m5!1s0x14a1bc55ee53ece7:0xf88c808dd92b6d74!8m2!3d37.9566025!4d23.7106779!16s%2Fg%2F11pw2vry8d?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D)  
+- [Restaurant Guru](https://restaurantguru.com)  
+
+---
+
+## Official Links
+
+- [Matzourana Website](https://www.matzourana.gr)  
+- [Matzourana Instagram](https://www.instagram.com/matzourana_eatery/)  
+- [Matzourana Pinterest](https://pin.it/55X8DXufq)  
+
+---
+
+## Friends & Community
+
+- [Friends Instagram](https://www.instagram.com/ukeinukein/)  
+- [Friends TikTok](https://www.tiktok.com/@ukeinukein/)  
+- [Friends YouTube](https://www.youtube.com/channel/UCTTUXPOnYEAqEA_e53FB89w)  
 
 ---
 
